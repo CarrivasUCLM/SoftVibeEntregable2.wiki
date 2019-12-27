@@ -4,7 +4,7 @@ En la wiki se añadirán paginas correspondientes al Testing y al Mantenimiento.
 
 Testing:
 * Informe de Testing
-* Resultados de Testing
+* Resultados Testing
 
 Mantenimiento:
 * Comparativa de Estados de Mantenimiento
